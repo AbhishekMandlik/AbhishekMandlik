@@ -6,6 +6,8 @@ I build and evaluate models for forecasting, recommendation, and language-model 
 
 [**Visit my portfolio**](https://abhishekmandlik.github.io/) · [LinkedIn](https://linkedin.com/in/abhishek-mandlik-604590224) · [IIT Gandhinagar Electrical Engineering](https://ee.iitgn.ac.in/)
 
+[![Forecast preview showing synthetic demand and a lagged forecast](forecast-preview.png)](https://abhishekmandlik.github.io/)
+
 ## Selected projects
 
 ### Forecasting, energy, and optimization
@@ -25,6 +27,8 @@ I build and evaluate models for forecasting, recommendation, and language-model 
 | **[High-Fidelity Image Restoration](https://github.com/AbhishekMandlik/high-fidelity-image-restoration)** | Compare alternating least squares and gradient updates for reconstructing missing grayscale pixels. |
 | **[Global Migration Network Analysis](https://github.com/AbhishekMandlik/Migration_Network_Analysis)** | I built country-level migration graphs and mapped flows for two periods. Our IIT Gandhinagar team studied how countries with different numbers of migration partners connect. |
 | **[Club Management System](https://github.com/AbhishekMandlik/Database-project)** | I designed the relational model and connected MySQL to a Flask app for managing campus club records. |
+
+[![Image restoration results showing the reference, masked input, and recovered pixels](restoration-preview.png)](https://github.com/AbhishekMandlik/high-fidelity-image-restoration)
 
 ### Web portfolio
 
