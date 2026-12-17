@@ -12,9 +12,9 @@ I build and evaluate models for forecasting, recommendation, and language-model 
 
 | Project | What you can explore |
 | --- | --- |
-| **[Demand Observatory](https://github.com/AbhishekMandlik/demand-observatory)** | Compare 15-day forecasts across five synthetic electricity grids under changing weather and demand. |
-| **[Battery State Estimation Lab](https://github.com/AbhishekMandlik/battery-state-estimation-lab)** | Estimate battery state of charge and compare storage dispatch strategies in a simulated microgrid. |
-| **[Polymer Experiment Design](https://github.com/AbhishekMandlik/polymer-experiment-design)** | Compare Bayesian optimization with random and Latin hypercube sampling under a fixed trial budget. |
+| **[Demand Observatory](https://github.com/AbhishekMandlik/demand-observatory)** | Compare 15-day forecasts across five synthetic electricity grids under changing weather and demand. [Live demo](https://demand-observatory-2mfjmn6sbm2nxum338fyw3.streamlit.app/) |
+| **[Battery State Estimation Lab](https://github.com/AbhishekMandlik/battery-state-estimation-lab)** | Estimate battery state of charge and compare storage dispatch strategies in a simulated microgrid. [Live demo](https://quxuhmqepenq3apjezicdk.streamlit.app/) |
+| **[Polymer Experiment Design](https://github.com/AbhishekMandlik/polymer-experiment-design)** | Compare Bayesian optimization with random and Latin hypercube sampling under a fixed trial budget. [Live demo](https://polymer-experiment-design-hmmulxsh3vc9tauxrencmu.streamlit.app/) |
 | **[Quant Volatility Prediction](https://github.com/AbhishekMandlik/QUANT_Volatality_Prediction)** | Explore stock volatility estimates and strategy notes from the HackRush quantitative finance challenge. |
 
 ### Algorithms and data analysis
