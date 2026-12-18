@@ -16,7 +16,7 @@ I build and evaluate models for forecasting, recommendation, and language-model 
 
 | Project | What you can explore |
 | --- | --- |
-| **[Demand Observatory](https://github.com/AbhishekMandlik/demand-observatory)** | Compare 15-day forecasts across five synthetic grids and test how fixed models respond to simulated load changes. [Live demo](https://demand-observatory-2mfjmn6sbm2nxum338fyw3.streamlit.app/) |
+| **[Demand Observatory](https://github.com/AbhishekMandlik/demand-observatory)** | Compare 15-day forecasts across five synthetic grids and test how fixed models respond to simulated load changes. [Live demo](https://demand-observatory-2mfjmn6sbm2nxum338fyw3.streamlit.app/) · [Live API](https://abhishek-demand-observatory-api.onrender.com/docs) |
 | **[Battery State Estimation Lab](https://github.com/AbhishekMandlik/battery-state-estimation-lab)** | Estimate battery state of charge and compare storage dispatch strategies in a simulated microgrid. [Live demo](https://quxuhmqepenq3apjezicdk.streamlit.app/) |
 | **[Polymer Experiment Design](https://github.com/AbhishekMandlik/polymer-experiment-design)** | Compare Bayesian optimization with random and Latin hypercube sampling under a fixed trial budget. [Live demo](https://polymer-experiment-design-hmmulxsh3vc9tauxrencmu.streamlit.app/) |
 | **[Quant Volatility Prediction](https://github.com/AbhishekMandlik/QUANT_Volatality_Prediction)** | Explore stock volatility estimates and strategy notes from the HackRush quantitative finance challenge. |
@@ -40,15 +40,10 @@ Try the interactive demand-spike demo and browse my projects, education, and tec
 
 ## Training and credentials
 
-| Course or accreditation | Issuer | Completed |
-| --- | --- | --- |
-| Mastering System Design: From Basics to Cracking Interviews | Udemy | Sep 2026 |
-| Python Design Patterns Masterclass | Udemy | Aug 2026 |
-| Prompt Engineering: How to Talk to the AIs | LinkedIn Learning | Oct 2025 |
-| AWS Partner: Accreditation (Technical) | AWS Training and Certification | Aug 2025 |
-| AWS Technical Essentials | AWS Training and Certification | Aug 2025 |
-| Executive Briefing: Natural Language Processing (NLP) | Udemy | Aug 2025 |
-| Data Structures in C++ | Coding Ninjas | Apr 2023 |
-| Introduction to C++ | Coding Ninjas | Jan 2023 |
+**AWS Training and Certification:** AWS Technical Essentials and AWS Partner: Accreditation (Technical).
+
+Additional training in system design, Python design patterns, NLP, prompt engineering, and C++ through Udemy, LinkedIn Learning, and Coding Ninjas.
+
+[See training and credentials](https://abhishekmandlik.github.io/#credentials)
 
 [View my education and technical skills](https://abhishekmandlik.github.io/#about)
