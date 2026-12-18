@@ -19,7 +19,7 @@ I build and evaluate models for forecasting, recommendation, and language-model 
 | **[Demand Observatory](https://github.com/AbhishekMandlik/demand-observatory)** | Compare 15-day forecasts across five synthetic grids and test how fixed models respond to simulated load changes. [Live demo](https://demand-observatory-2mfjmn6sbm2nxum338fyw3.streamlit.app/) · [Live API](https://abhishek-demand-observatory-api.onrender.com/docs) |
 | **[Battery State Estimation Lab](https://github.com/AbhishekMandlik/battery-state-estimation-lab)** | Estimate battery state of charge and compare storage dispatch strategies in a simulated microgrid. [Live demo](https://quxuhmqepenq3apjezicdk.streamlit.app/) |
 | **[Polymer Experiment Design](https://github.com/AbhishekMandlik/polymer-experiment-design)** | Compare Bayesian optimization with random and Latin hypercube sampling under a fixed trial budget. [Live demo](https://polymer-experiment-design-hmmulxsh3vc9tauxrencmu.streamlit.app/) |
-| **[Quant Volatility Prediction](https://github.com/AbhishekMandlik/QUANT_Volatality_Prediction)** | Explore stock volatility estimates and strategy notes from the HackRush quantitative finance challenge. |
+| **[Quant Volatility Prediction](https://github.com/AbhishekMandlik/quant-volatility-prediction)** | Explore stock volatility estimates and strategy notes from the HackRush quantitative finance challenge. |
 
 ### Algorithms and data analysis
 
