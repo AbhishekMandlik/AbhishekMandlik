@@ -1,10 +1,12 @@
 # Abhishek Mandlik
 
-**Senior Associate Data Scientist at Publicis Sapient · B.Tech. Electrical Engineering, IIT Gandhinagar**
+**Data Scientist · Time-series forecasting & ML systems**
+
+Senior Associate Data Scientist at Publicis Sapient · B.Tech. Electrical Engineering, IIT Gandhinagar
 
 I build and evaluate models for forecasting, recommendation, and language-model evaluation. My public projects explore a question that connects my work in forecasting, sensing, and optimization: what can a model tell us before we make a decision?
 
-[**Visit my portfolio**](https://abhishekmandlik.github.io/) · [ORCID](https://orcid.org/0009-0004-7616-3479) · [LinkedIn](https://linkedin.com/in/abhishek-mandlik-604590224) · [IIT Gandhinagar Electrical Engineering](https://ee.iitgn.ac.in/)
+[**Visit my portfolio**](https://abhishekmandlik.github.io/) · [Download CV](https://abhishekmandlik.github.io/Abhishek-Mandlik-CV.pdf) · [ORCID](https://orcid.org/0009-0004-7616-3479) · [LinkedIn](https://linkedin.com/in/abhishek-mandlik-604590224) · [IIT Gandhinagar Electrical Engineering](https://ee.iitgn.ac.in/)
 
 [![Forecast preview showing synthetic demand and a lagged forecast](forecast-preview.png)](https://abhishekmandlik.github.io/)
 
